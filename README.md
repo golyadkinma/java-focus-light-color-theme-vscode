@@ -259,4 +259,3 @@ See [LICENSE](./LICENSE) for details.
 
 **Less noise. More focus.**
 
-Developed by Maksim Golyadkin.
