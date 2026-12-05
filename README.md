@@ -1,4 +1,4 @@
-![Java Focus Light Preview](./assets/preview.png)
+![Java Focus Light Preview](./preview.png)
 
 # Java Focus Light
 
